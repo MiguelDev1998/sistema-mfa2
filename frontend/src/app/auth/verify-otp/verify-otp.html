@@ -1,0 +1,32 @@
+<div class="otp-container">
+  <div class="otp-box">
+    <h2>Verificación MFA</h2>
+    <p class="subtext">
+      Ingresa el código de verificación que fue enviado a tu correo electrónico.
+    </p>
+
+    <form (submit)="submit(); $event.preventDefault()">
+      <div class="input-group">
+        <label for="code">Código OTP</label>
+        <input
+          id="code"
+          type="text"
+          [(ngModel)]="code"
+          name="code"
+          maxlength="6"
+          placeholder="Ej. 458321"
+          required
+        />
+      </div>
+
+      <button type="submit" class="btn-verify">Verificar Código</button>
+
+      <div class="back-link">
+        <p>¿No recibiste el código?</p>
+        <button type="button" class="btn-back" (click)="volverLogin()">
+          Volver al Login
+        </button>
+      </div>
+    </form>
+  </div>
+</div>

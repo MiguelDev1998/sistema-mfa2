@@ -1,0 +1,52 @@
+<div class="register-container">
+  <div class="register-box">
+    <h2>Crear una cuenta</h2>
+
+    <form (submit)="submit(); $event.preventDefault()">
+      <div class="input-group">
+        <label for="nombre">Nombre completo</label>
+        <input
+          id="nombre"
+          type="text"
+          [(ngModel)]="nombre"
+          name="nombre"
+          placeholder="Ej. Miguel López"
+          required
+        />
+      </div>
+
+      <div class="input-group">
+        <label for="email">Correo electrónico</label>
+        <input
+          id="email"
+          type="email"
+          [(ngModel)]="email"
+          name="email"
+          placeholder="Ej. usuario@correo.com"
+          required
+        />
+      </div>
+
+      <div class="input-group">
+        <label for="password">Contraseña</label>
+        <input
+          id="password"
+          type="password"
+          [(ngModel)]="password"
+          name="password"
+          placeholder="********"
+          required
+        />
+      </div>
+
+      <button type="submit" class="btn-register">Registrarme</button>
+
+      <div class="login-link">
+        <p>¿Ya tienes cuenta?</p>
+        <button type="button" class="btn-login" (click)="irALogin()">
+          Iniciar Sesión
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
