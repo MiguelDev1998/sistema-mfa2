@@ -1,0 +1,30 @@
+# ========================================
+# 🧱 SISTEMA MFA - .gitignore Global
+# Ignora archivos innecesarios (Angular + Node)
+# ========================================
+
+# Backend / Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+.env
+*.env
+*.log
+logs/
+
+# Angular / Frontend
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.angular/
+.angular/cache
+.tmp
+/out-tsc
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.history/
+coverage/
